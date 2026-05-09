@@ -1,0 +1,59 @@
+==============================================================
+  GALACTIC BRAIN v4
+  - Notes auto plus exhaustives (liens vers brain Claude)
+  - MCP avec ECRITURE : Claude peut sauvegarder dans Obsidian
+  - Notes Claude apparaissent comme satellites des projets
+==============================================================
+
+------ INSTALLATION ------
+
+Si tu as deja v3 installe :
+   1. Lance install.bat (ecrase l'ancien)
+   2. Si tu as des questions sur l'install, le LIRE-MOI v3 est valable
+
+Si premiere installation :
+   1. Double-clique install.bat
+   2. Suis les instructions a la fin
+
+------ NOUVEAUTES v4 ------
+
+Cote plugin Obsidian :
+   - 7e filtre "Claude" (touche 7)
+   - Couleur orange pour les satellites Claude
+   - Notes auto-generees ont une section "Liens vers brain Claude"
+
+Cote serveur MCP :
+   - 6 nouveaux outils d'ecriture :
+     * add_improvement / check_improvement / list_improvements
+     * add_conversation / add_reflection / save_session
+     * create_satellite_note / list_satellites
+   - Notes ecrites par Claude vont dans GalacticBrain/_claude/<RepoName>/
+     et apparaissent comme SATELLITES de leur repo dans la 3D
+
+------ COMMENT UTILISER L'ECRITURE ------
+
+Dans Claude Desktop, dis simplement :
+
+   "Pour Kinka, ajoute une amelioration : refactoriser le module
+    auth en utilisant des refresh tokens, priorite high, securite"
+   -> Claude appelle add_improvement automatiquement
+
+   "Sauvegarde cette session pour Kinka, on a decide d'utiliser
+    PostgreSQL au lieu de MySQL"
+   -> Claude appelle save_session, ecrit dans Projets/Kinka/Suivi.md
+
+   "Marque comme fait l'amelioration sur les refresh tokens dans Kinka"
+   -> Claude appelle check_improvement
+
+Le system prompt que tu as configure dans claude_desktop_config.json
+fait que Claude le fait MEME sans qu'on le demande, dès qu'il detecte
+une amelioration ou une decision importante.
+
+------ APRES INSTALLATION ------
+
+   1. Quitte Obsidian et Claude Desktop completement
+   2. Relance les deux
+   3. Dans Obsidian : desactive et reactive Galactic Brain
+   4. Clique [Sync] pour mettre a jour
+   5. Dans Claude : tape "Donne-moi un brief sur Kinka"
+      -> tu verras Claude utiliser les outils

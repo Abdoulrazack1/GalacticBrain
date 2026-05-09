@@ -1,0 +1,10 @@
+{
+  "id": "galactic-brain",
+  "name": "Galactic Brain",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Visualise tes repos GitHub comme un univers 3D. Chaque galaxie est un projet, chaque étoile une feature ou une stack technique. Clique sur une galaxie pour ouvrir la note Markdown détaillée du projet.",
+  "author": "Abdoul",
+  "authorUrl": "https://github.com/Abdoulrazack1",
+  "isDesktopOnly": false
+}
